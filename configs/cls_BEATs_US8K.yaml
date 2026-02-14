@@ -1,0 +1,26 @@
+seed: 42
+mode: "train"
+data_dir: "/data/UrbanSound8K/audio"
+annotation_dir: "/data/UrbanSound8K/metadata/UrbanSound8K.csv"
+save_model_dir: "./models/US8K_BEATs"
+save_wav_dir: "./results/US8K_wav"
+
+data:
+  sr: 16000
+  test_fold: 1 # Test로 사용할 fold 번호
+
+baseline:
+  model: "beats"
+  bitrate: 6.0
+  freeze_baseline: True
+  load_pretrained: null
+
+train:
+  batch_size: 32
+  learning_rate: 0.0001
+  epochs: 20
+  num_workers: 4
+
+log:
+  wandb: True
+  process_name: "US8K_Classification"

@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore data
+*.csv
+
+# Ignore logs
+*.log
+
+# Ignore VS Code settings
+.vscode/
+
+wandb/
